@@ -1,0 +1,14 @@
+void checkage()
+{
+    int age;
+    printf("enter the age")
+    scanf("%d",age);
+    if(age>=18)
+    printf("eligible to vote");
+else
+printf("not eligible");
+} 
+int main()
+{
+    checkage();
+}
